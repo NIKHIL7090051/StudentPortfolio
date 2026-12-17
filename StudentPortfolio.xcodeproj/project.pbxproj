@@ -1,0 +1,376 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* StudentPortfolioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* StudentPortfolioApp.swift */; };
+		AA0000020000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000002 /* ContentView.swift */; };
+		AA0000030000000000000003 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000030000000000000003 /* AppTheme.swift */; };
+		AA0000040000000000000004 /* PortfolioModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000004 /* PortfolioModels.swift */; };
+		AA0000050000000000000005 /* PortfolioData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000005 /* PortfolioData.swift */; };
+		AA0000060000000000000006 /* FlowTagLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000006 /* FlowTagLayout.swift */; };
+		AA0000070000000000000007 /* SectionHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000007 /* SectionHeaderView.swift */; };
+		AA0000080000000000000008 /* SkillProgressCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000008 /* SkillProgressCard.swift */; };
+		AA0000090000000000000009 /* EducationAndCertificateCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000009 /* EducationAndCertificateCards.swift */; };
+		AA0000100000000000000010 /* ProjectCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000100000000000000010 /* ProjectCardView.swift */; };
+		AA0000110000000000000011 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000110000000000000011 /* HomeView.swift */; };
+		AA0000120000000000000012 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000120000000000000012 /* AboutView.swift */; };
+		AA0000130000000000000013 /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000130000000000000013 /* ProjectsView.swift */; };
+		AA0000140000000000000014 /* ProjectDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000140000000000000014 /* ProjectDetailView.swift */; };
+		AA0000150000000000000015 /* CertificateDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000150000000000000015 /* CertificateDetailView.swift */; };
+		AA0000160000000000000016 /* ContactView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000160000000000000016 /* ContactView.swift */; };
+		AA0000170000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000170000000000000017 /* Assets.xcassets */; };
+		AA0000180000000000000018 /* ProfileStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000180000000000000018 /* ProfileStorageService.swift */; };
+		AA0000190000000000000019 /* PortfolioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000190000000000000019 /* PortfolioViewModel.swift */; };
+		AA0000200000000000000020 /* ProfileAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000200000000000000020 /* ProfileAvatarView.swift */; };
+		AA0000210000000000000021 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000210000000000000021 /* EditProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000001 /* StudentPortfolio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudentPortfolio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000010000000000000001 /* StudentPortfolioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudentPortfolioApp.swift; sourceTree = "<group>"; };
+		BB0000020000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB0000030000000000000003 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		BB0000040000000000000004 /* PortfolioModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioModels.swift; sourceTree = "<group>"; };
+		BB0000050000000000000005 /* PortfolioData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioData.swift; sourceTree = "<group>"; };
+		BB0000060000000000000006 /* FlowTagLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowTagLayout.swift; sourceTree = "<group>"; };
+		BB0000070000000000000007 /* SectionHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeaderView.swift; sourceTree = "<group>"; };
+		BB0000080000000000000008 /* SkillProgressCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillProgressCard.swift; sourceTree = "<group>"; };
+		BB0000090000000000000009 /* EducationAndCertificateCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EducationAndCertificateCards.swift; sourceTree = "<group>"; };
+		BB0000100000000000000010 /* ProjectCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectCardView.swift; sourceTree = "<group>"; };
+		BB0000110000000000000011 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BB0000120000000000000012 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		BB0000130000000000000013 /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+		BB0000140000000000000014 /* ProjectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDetailView.swift; sourceTree = "<group>"; };
+		BB0000150000000000000015 /* CertificateDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificateDetailView.swift; sourceTree = "<group>"; };
+		BB0000160000000000000016 /* ContactView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactView.swift; sourceTree = "<group>"; };
+		BB0000170000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0000180000000000000018 /* ProfileStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStorageService.swift; sourceTree = "<group>"; };
+		BB0000190000000000000019 /* PortfolioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortfolioViewModel.swift; sourceTree = "<group>"; };
+		BB0000200000000000000020 /* ProfileAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileAvatarView.swift; sourceTree = "<group>"; };
+		BB0000210000000000000021 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DD0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				DD0000010000000000000001 /* StudentPortfolio */,
+				DD0000020000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD0000010000000000000001 /* StudentPortfolio */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* StudentPortfolioApp.swift */,
+				BB0000020000000000000002 /* ContentView.swift */,
+				DD0000030000000000000003 /* Theme */,
+				DD0000040000000000000004 /* Models */,
+				DD0000070000000000000007 /* Services */,
+				DD0000080000000000000008 /* ViewModels */,
+				DD0000050000000000000005 /* Components */,
+				DD0000060000000000000006 /* Views */,
+				BB0000170000000000000017 /* Assets.xcassets */,
+			);
+			path = StudentPortfolio;
+			sourceTree = "<group>";
+		};
+		DD0000020000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000001 /* StudentPortfolio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD0000030000000000000003 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000030000000000000003 /* AppTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		DD0000040000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000040000000000000004 /* PortfolioModels.swift */,
+				BB0000050000000000000005 /* PortfolioData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DD0000050000000000000005 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000060000000000000006 /* FlowTagLayout.swift */,
+				BB0000070000000000000007 /* SectionHeaderView.swift */,
+				BB0000080000000000000008 /* SkillProgressCard.swift */,
+				BB0000090000000000000009 /* EducationAndCertificateCards.swift */,
+				BB0000100000000000000010 /* ProjectCardView.swift */,
+				BB0000200000000000000020 /* ProfileAvatarView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		DD0000060000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000110000000000000011 /* HomeView.swift */,
+				BB0000210000000000000021 /* EditProfileView.swift */,
+				BB0000120000000000000012 /* AboutView.swift */,
+				BB0000130000000000000013 /* ProjectsView.swift */,
+				BB0000140000000000000014 /* ProjectDetailView.swift */,
+				BB0000150000000000000015 /* CertificateDetailView.swift */,
+				BB0000160000000000000016 /* ContactView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DD0000070000000000000007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000180000000000000018 /* ProfileStorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DD0000080000000000000008 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000190000000000000019 /* PortfolioViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE0000010000000000000001 /* StudentPortfolio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000020000000000000002 /* Build configuration list for PBXNativeTarget "StudentPortfolio" */;
+			buildPhases = (
+				CC0000020000000000000002 /* Sources */,
+				CC0000010000000000000001 /* Frameworks */,
+				CC0000030000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StudentPortfolio;
+			productName = StudentPortfolio;
+			productReference = BB0000000000000000000001 /* StudentPortfolio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = FF0000010000000000000001 /* Build configuration list for PBXProject "StudentPortfolio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DD0000000000000000000001;
+			productRefGroup = DD0000020000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE0000010000000000000001 /* StudentPortfolio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC0000030000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000170000000000000017 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC0000020000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* StudentPortfolioApp.swift in Sources */,
+				AA0000020000000000000002 /* ContentView.swift in Sources */,
+				AA0000030000000000000003 /* AppTheme.swift in Sources */,
+				AA0000040000000000000004 /* PortfolioModels.swift in Sources */,
+				AA0000050000000000000005 /* PortfolioData.swift in Sources */,
+				AA0000060000000000000006 /* FlowTagLayout.swift in Sources */,
+				AA0000070000000000000007 /* SectionHeaderView.swift in Sources */,
+				AA0000080000000000000008 /* SkillProgressCard.swift in Sources */,
+				AA0000090000000000000009 /* EducationAndCertificateCards.swift in Sources */,
+				AA0000100000000000000010 /* ProjectCardView.swift in Sources */,
+				AA0000110000000000000011 /* HomeView.swift in Sources */,
+				AA0000120000000000000012 /* AboutView.swift in Sources */,
+				AA0000130000000000000013 /* ProjectsView.swift in Sources */,
+				AA0000140000000000000014 /* ProjectDetailView.swift in Sources */,
+				AA0000150000000000000015 /* CertificateDetailView.swift in Sources */,
+				AA0000160000000000000016 /* ContactView.swift in Sources */,
+				AA0000180000000000000018 /* ProfileStorageService.swift in Sources */,
+				AA0000190000000000000019 /* PortfolioViewModel.swift in Sources */,
+				AA0000200000000000000020 /* ProfileAvatarView.swift in Sources */,
+				AA0000210000000000000021 /* EditProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FF0000030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FF0000040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF0000050000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select a photo from your library to personalize your student portfolio profile.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.student.StudentPortfolio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FF0000060000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select a photo from your library to personalize your student portfolio profile.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.student.StudentPortfolio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF0000010000000000000001 /* Build configuration list for PBXProject "StudentPortfolio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF0000030000000000000003 /* Debug */,
+				FF0000040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF0000020000000000000002 /* Build configuration list for PBXNativeTarget "StudentPortfolio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF0000050000000000000005 /* Debug */,
+				FF0000060000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = EE0000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "cert_ios_swift.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
