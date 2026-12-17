@@ -62,6 +62,16 @@ struct HomeView: View {
             .navigationTitle("Portfolio")
             .navigationBarTitleDisplayMode(.large)
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button {
+                        UserDefaults.standard.set(false, forKey: "hasCompletedOnboarding")
+                    } label: {
+                        Label("Welcome", systemImage: "sparkles")
+                            .font(AppTheme.Typography.button)
+                    }
+                    .tint(AppTheme.primaryBlue)
+                }
+
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
                         isShowingEditProfile = true

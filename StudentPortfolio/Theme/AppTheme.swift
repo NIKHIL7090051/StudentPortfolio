@@ -28,6 +28,11 @@ enum AppTheme {
         endPoint: .bottomTrailing
     )
 
+    static let onboardingGradientColors: [Color] = [
+        Color("GradientTop"),
+        Color("GradientBottom")
+    ]
+
     // MARK: - Layout Constants
     static let cardCornerRadius: CGFloat = 18
     static let smallCornerRadius: CGFloat = 12

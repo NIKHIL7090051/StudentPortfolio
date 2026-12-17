@@ -10,9 +10,27 @@ enum PortfolioTab: Hashable {
 
 /// Root view providing the bottom TabView navigation across Home, About, Projects, and Contact.
 struct ContentView: View {
+    @AppStorage("hasCompletedOnboarding") private var hasCompletedOnboarding = false
     @State private var selectedTab: PortfolioTab = .home
 
     var body: some View {
+        Group {
+            if hasCompletedOnboarding {
+                mainTabView
+                    .transition(.opacity.combined(with: .scale(scale: 0.98)))
+            } else {
+                OnboardingFlowView {
+                    withAnimation(.easeInOut(duration: 0.35)) {
+                        hasCompletedOnboarding = true
+                    }
+                }
+                .transition(.opacity)
+            }
+        }
+        .preferredColorScheme(hasCompletedOnboarding ? .light : .dark)
+    }
+
+    private var mainTabView: some View {
         TabView(selection: $selectedTab) {
             HomeView(selectedTab: $selectedTab)
                 .tabItem {
@@ -39,7 +57,6 @@ struct ContentView: View {
                 .tag(PortfolioTab.contact)
         }
         .tint(AppTheme.primaryBlue)
-        .preferredColorScheme(.light)
     }
 }
 
